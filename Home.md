@@ -12,7 +12,7 @@ If you have added custom metadata in your project that you want to expose, you m
 After that you may add variables with the exact name of the metadata you want to expose to that new class.
 
 ## Tweaking Settings
-This plugin exposes both project settings and user settings, located in under the Plugins category, with the *NeatMetadata* name.
+This plugin exposes both project settings and user settings, located in the Plugins category, with the *NeatMetadata* name.
 ### Project Settings
 Project settings for NeatMetadata involves either allowing or denying certain metadata collections from appearing. If both of these arrays are empty, all collections will be visible, which is the default behavior.
 
